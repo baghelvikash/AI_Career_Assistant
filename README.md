@@ -16,3 +16,12 @@ An AI-powered application to help users with career guidance, job recommendation
 - OpenAI API
 - Flask
 - Agentic AI
+
+#Progress
+
+Day 2
+- Loaded the dataset
+- Explored dataset shape
+- viewed coulmn names
+- Displayed first 5 rows
+- Displayed last 5 rows
